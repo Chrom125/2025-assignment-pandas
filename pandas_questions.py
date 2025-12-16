@@ -105,8 +105,6 @@ def plot_referendum_map(referendum_result_by_regions):
 
     gdf = pd.concat([gdf, referendum_result_by_regions], axis=1)
 
-    print(gdf)
-
     gdf["ratio"] = gdf["Choice A"] / (gdf["Choice A"] + gdf["Choice B"])
 
     gdf.plot("ratio", legend=True, legend_kwds={
